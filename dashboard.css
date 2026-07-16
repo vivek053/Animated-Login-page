@@ -1,0 +1,113 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Poppins", sans-serif;
+}
+
+body {
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	min-height: 100vh;
+}
+
+.dashboard {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	min-height: 100vh;
+	padding: 40px 20px;
+}
+
+.container {
+	width: 100%;
+	max-width: 1200px;
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 50px;
+	background: rgba(255, 255, 255, 0.25);
+	backdrop-filter: blur(15px);
+	border: 1px solid rgba(255, 255, 255, 0.5);
+	border-radius: 20px;
+	padding: 30px;
+	box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+	color: #fff;
+	font-size: 2.5em;
+	font-weight: 600;
+}
+
+.logout-btn {
+	padding: 12px 30px;
+	background: rgba(255, 255, 255, 0.3);
+	color: #fff;
+	border: 1px solid rgba(255, 255, 255, 0.5);
+	border-radius: 10px;
+	font-size: 1em;
+	font-weight: 500;
+	cursor: pointer;
+	transition: 0.3s;
+	backdrop-filter: blur(10px);
+}
+
+.logout-btn:hover {
+	background: rgba(255, 255, 255, 0.5);
+	transform: scale(1.05);
+}
+
+main {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 30px;
+}
+
+.card {
+	background: rgba(255, 255, 255, 0.25);
+	backdrop-filter: blur(15px);
+	border: 1px solid rgba(255, 255, 255, 0.5);
+	border-radius: 20px;
+	padding: 40px;
+	box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+	transition: 0.3s;
+	cursor: pointer;
+}
+
+.card:hover {
+	transform: translateY(-10px);
+	background: rgba(255, 255, 255, 0.35);
+}
+
+.card h2 {
+	color: #fff;
+	font-size: 1.8em;
+	margin-bottom: 15px;
+}
+
+.card p {
+	color: rgba(255, 255, 255, 0.9);
+	font-size: 1.1em;
+	line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+	header {
+		flex-direction: column;
+		gap: 20px;
+		text-align: center;
+	}
+
+	header h1 {
+		font-size: 2em;
+	}
+
+	main {
+		grid-template-columns: 1fr;
+	}
+}
